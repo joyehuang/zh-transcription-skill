@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+funasr_result.json
+whisper_ref.srt
+*.wav
