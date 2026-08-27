@@ -15,7 +15,9 @@
 prompt/context/loop engineering, harness, skills, multi-agent, agent, RAG, rerank, chunk,
 OpenClaw, Nanobrowser, Hermes Agent, LangChain, Terminal-Bench, GPT-5.2 Codex, Grok, xAI,
 Vercel AI SDK, Claude, Codex, Anthropic, OpenAI, Google AI Studio, cron job, codebase,
-context creation, sandbox, 超级个体, 护城河, 沙箱。
+context creation, sandbox, 超级个体, 护城河, 沙箱,
+Herdr, tmux, Cumora, Manus, LangGraph, DeepSeek, multi-agent, spawn, sub-agent,
+orchestration tax, worktree, workspace, AGENTS.md, CLAUDE.md, TDD, Intercom, Mixpanel。
 <!-- WHISPER-PROMPT-END -->
 
 > 换成做会议纪要/播客时，把上面替换成本次的专有名词（人名、产品名、项目代号、行业黑话）。
